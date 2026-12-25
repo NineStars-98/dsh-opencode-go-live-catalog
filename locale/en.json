@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go live catalog",
+    "description": "Keeps the OpenCode Go model selector in sync with OpenCode's public catalogue. Refreshes shortly after startup and every 30 minutes; a failed refresh keeps the last good list."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go 实时模型目录",
+    "description": "自动把 OpenCode Go 的聊天模型列表同步到 OpenCode 公开目录：启动后刷新，之后每 30 分钟检查一次；刷新失败时保留上一次可用列表，不发送 API Key。"
+  }
+}

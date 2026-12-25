@@ -1,0 +1,47 @@
+{
+  "name": "dsh-opencode-go-live-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sync the OpenCode Go model selector in DeepSeek Harness with OpenCode's public live catalogue.",
+  "license": "MIT",
+  "author": "NineStars-98",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NineStars-98/dsh-opencode-go-live-catalog.git"
+  },
+  "homepage": "https://github.com/NineStars-98/dsh-opencode-go-live-catalog#readme",
+  "bugs": {
+    "url": "https://github.com/NineStars-98/dsh-opencode-go-live-catalog/issues"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./catalog": "./catalog.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "files": [
+    "index.js",
+    "catalog.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/catalog.test.mjs"
+  }
+}

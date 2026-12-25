@@ -1,0 +1,6 @@
+- insert:
+    - id: opencode-go-live-catalog
+      name: dsh-opencode-go-live-catalog
+      config:
+        apiKeyEnv: OPENCODE_GO_API_KEY
+        displayName: OpenCode Go
