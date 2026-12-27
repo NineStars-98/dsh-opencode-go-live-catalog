@@ -41,7 +41,7 @@ git clone https://github.com/NineStars-98/dsh-opencode-go-live-catalog.git
 
 ## 兼容性与边界
 
-- 在 DSH `0.3.0-rc.5`（内置 pi-ai `1.9.0`）上编写和验证。
+- 从 `1.0.1` 起兼容范围为 `engines.dsh: "^0.4.0-rc.1"`；已在 DSH `0.4.0-rc.1`（内置 pi-ai `1.11.0`）上编写和验证。
 - DSH 的 pi-ai 适配器当前适合静态目录；本插件通过其 `ctx.piAiProviders` 注册行，并同步当前安装中 pi-ai 使用的内存模型表，以支持同一提供方下不同模型使用不同协议（OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、Google Generative AI）。
 - 该内存模型表属于 DSH/pi-ai 安装内部结构，而非长期稳定的第三方 API。DSH 大版本升级后若结构变化，刷新会失败并保留原列表，日志会说明错误；需要重新适配时再更新插件。
 - OpenCode 的目录端点是公开但未承诺永久冻结的接口。插件对返回结构、数量、重复 ID、端点域名做了校验；接口变更导致无法安全解析时选择不更新，而不是猜模型能力。

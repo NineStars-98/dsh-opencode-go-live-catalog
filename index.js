@@ -2,7 +2,7 @@
  * DeepSeek Harness host plugin: keep the OpenCode Go model selector in step
  * with OpenCode's public catalogue.
  *
- * DSH 0.3.0-rc.5 ships a static pi-ai 1.9.0 OpenCode Go catalogue. Refreshing
+ * DSH 0.4.0-rc.1 ships a static pi-ai 1.11.0 OpenCode Go catalogue. Refreshing
  * it through `ctx.piAiProviders.register()` alone cannot add models that speak
  * a different protocol from the installed ones, because a profile can only
  * override the wire protocol for the whole route. We therefore update the
@@ -30,7 +30,7 @@ export const inject = ['piAiProviders']
 
 const REFRESH_INTERVAL_MS = 30 * 60 * 1000
 const RETRY_INTERVAL_MS = 60 * 1000
-const PLUGIN_VERSION = '1.0.0'
+const PLUGIN_VERSION = '1.0.1'
 const DSH_HOME = process.env.DSH_HOME || path.join(os.homedir(), '.dsh')
 const STATUS_FILE = path.join(DSH_HOME, 'logs', 'opencode-go-live-catalog-status.json')
 const RUNTIME_FACTS = {

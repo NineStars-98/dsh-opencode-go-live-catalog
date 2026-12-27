@@ -14,7 +14,7 @@ export const DEFAULT_TIMEOUT_MS = 20_000
 export const MIN_CHAT_MODELS = 5
 export const MAX_RESPONSE_BYTES = 2 * 1024 * 1024
 
-const USER_AGENT = 'dsh-opencode-go-live-catalog/1.0.0 (+DeepSeek Harness plugin)'
+const USER_AGENT = 'dsh-opencode-go-live-catalog/1.0.1 (+DeepSeek Harness plugin)'
 
 const THINKING_LEVELS = ['off', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max']
 

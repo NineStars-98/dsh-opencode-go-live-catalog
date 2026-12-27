@@ -1,6 +1,6 @@
 {
   "name": "dsh-opencode-go-live-catalog",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Sync the OpenCode Go model selector in DeepSeek Harness with OpenCode's public live catalogue.",
@@ -24,7 +24,7 @@
   },
   "icon": "./icon.svg",
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "files": [
     "index.js",
